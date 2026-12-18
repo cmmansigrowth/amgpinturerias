@@ -1,0 +1,197 @@
+[
+  {
+    "categoria": "Látex interior",
+    "sku": "MIU-LPI",
+    "nombre": "Latex Profesional Interior Miura",
+    "marca": "Miura",
+    "precio": "",
+    "descripcion": "Látex para interior de acabado mate, pensado para obra y uso profesional. Buen poder cubritivo y fácil aplicación.",
+    "imagenes": [
+      "assets/productos/miu-lpi.svg"
+    ],
+    "activo": "sí",
+    "destacado": "sí",
+    "stock": "sí",
+    "ficha": "Uso: interior; Terminación: mate; Línea: profesional; Presentaciones: consultar"
+  },
+  {
+    "categoria": "Cielorrasos",
+    "sku": "MIU-CIE",
+    "nombre": "Latex Cielorrasos Miura",
+    "marca": "Miura",
+    "precio": "",
+    "descripcion": "Látex mate para interior de salpicado mínimo, formulado para pintar techos y cielorrasos con buena nivelación.",
+    "imagenes": [
+      "assets/productos/miu-cie.svg"
+    ],
+    "activo": "sí",
+    "destacado": "sí",
+    "stock": "sí",
+    "ficha": "Uso: cielorrasos y techos interiores; Terminación: mate; Ventaja: mínimo salpicado; Presentaciones: consultar"
+  },
+  {
+    "categoria": "Látex interior",
+    "sku": "MIU-ACR",
+    "nombre": "Latex Acrílico Interior Miura",
+    "marca": "Miura",
+    "precio": "",
+    "descripcion": "Látex antihongos para interiores de alta calidad. Ideal para ambientes con humedad como baños y cocinas.",
+    "imagenes": [
+      "assets/productos/miu-acr.svg"
+    ],
+    "activo": "sí",
+    "destacado": "",
+    "stock": "sí",
+    "ficha": "Uso: interior; Protección: antihongos; Terminación: mate; Presentaciones: consultar"
+  },
+  {
+    "categoria": "Látex interior",
+    "sku": "MIU-MUL",
+    "nombre": "Latex Lavable Multiespacio Miura",
+    "marca": "Miura",
+    "precio": "",
+    "descripcion": "Látex de colores con buen poder cubritivo, lavable, para renovar cualquier ambiente de la casa.",
+    "imagenes": [
+      "assets/productos/miu-mul.svg"
+    ],
+    "activo": "sí",
+    "destacado": "sí",
+    "stock": "sí",
+    "ficha": "Uso: interior; Propiedad: lavable; Colores: consultar carta; Presentaciones: consultar"
+  },
+  {
+    "categoria": "Látex interior",
+    "sku": "MIU-SAT",
+    "nombre": "Latex Satinado Miura",
+    "marca": "Miura",
+    "precio": "",
+    "descripcion": "Látex de terminación sedosa gracias a su brillo satinado. Lavable y resistente al uso diario.",
+    "imagenes": [
+      "assets/productos/miu-sat.svg"
+    ],
+    "activo": "sí",
+    "destacado": "sí",
+    "stock": "sí",
+    "ficha": "Uso: interior; Terminación: satinada; Propiedad: lavable; Presentaciones: consultar"
+  },
+  {
+    "categoria": "Látex interior y exterior",
+    "sku": "MIU-PIE",
+    "nombre": "Latex Profesional Interior Exterior Miura",
+    "marca": "Miura",
+    "precio": "",
+    "descripcion": "Látex para interior y exterior de gran rendimiento, pensado para obra y frentes.",
+    "imagenes": [
+      "assets/productos/miu-pie.svg"
+    ],
+    "activo": "sí",
+    "destacado": "",
+    "stock": "sí",
+    "ficha": "Uso: interior y exterior; Terminación: mate; Línea: profesional; Presentaciones: consultar"
+  },
+  {
+    "categoria": "Látex interior",
+    "sku": "MIU-VIN",
+    "nombre": "Latex Vinílico Interior Miura",
+    "marca": "Miura",
+    "precio": "",
+    "descripcion": "Látex para interior de fácil aplicación. Opción económica para paredes y obra.",
+    "imagenes": [
+      "assets/productos/miu-vin.svg"
+    ],
+    "activo": "sí",
+    "destacado": "",
+    "stock": "sí",
+    "ficha": "Uso: interior; Terminación: mate; Tipo: vinílico; Presentaciones: consultar"
+  },
+  {
+    "categoria": "Fijadores y selladores",
+    "sku": "MIU-FIJ",
+    "nombre": "Fijador Sellador Mano Previa Miura",
+    "marca": "Miura",
+    "precio": "",
+    "descripcion": "Fijador sellador antihongo, de bajo olor. Prepara la superficie antes de pintar y mejora la adherencia del látex.",
+    "imagenes": [
+      "assets/productos/miu-fij.svg"
+    ],
+    "activo": "sí",
+    "destacado": "sí",
+    "stock": "sí",
+    "ficha": "Uso: mano previa en interior y exterior; Protección: antihongo; Olor: bajo; Presentaciones: consultar"
+  },
+  {
+    "categoria": "Látex interior",
+    "sku": "MIU-LAV",
+    "nombre": "Latex Lavable Interior Miura",
+    "marca": "Miura",
+    "precio": "",
+    "descripcion": "Látex para interior de excelente poder cubritivo y terminación lavable.",
+    "imagenes": [
+      "assets/productos/miu-lav.svg"
+    ],
+    "activo": "sí",
+    "destacado": "",
+    "stock": "sí",
+    "ficha": "Uso: interior; Propiedad: lavable; Terminación: mate; Presentaciones: consultar"
+  },
+  {
+    "categoria": "Látex interior y exterior",
+    "sku": "MIU-IEX",
+    "nombre": "Latex Interior Exterior Miura",
+    "marca": "Miura",
+    "precio": "",
+    "descripcion": "Látex mate para interior y exterior, resistente a la intemperie, para frentes y paredes.",
+    "imagenes": [
+      "assets/productos/miu-iex.svg"
+    ],
+    "activo": "sí",
+    "destacado": "",
+    "stock": "sí",
+    "ficha": "Uso: interior y exterior; Terminación: mate; Presentaciones: consultar"
+  },
+  {
+    "categoria": "Accesorios",
+    "sku": "ACC-ROD22",
+    "nombre": "Rodillo de lana 22 cm",
+    "marca": "",
+    "precio": "",
+    "descripcion": "Rodillo de lana para látex en paredes y cielorrasos. Producto de ejemplo: reemplazar por la línea real de accesorios.",
+    "imagenes": [
+      "assets/productos/acc-rod22.svg"
+    ],
+    "activo": "sí",
+    "destacado": "",
+    "stock": "sí",
+    "ficha": "Ancho: 22 cm; Uso: látex; Material: lana"
+  },
+  {
+    "categoria": "Accesorios",
+    "sku": "ACC-PIN",
+    "nombre": "Pincel para pintura",
+    "marca": "",
+    "precio": "",
+    "descripcion": "Pincel para recortes, marcos y terminaciones. Producto de ejemplo: reemplazar por la línea real de accesorios.",
+    "imagenes": [
+      "assets/productos/acc-pin.svg"
+    ],
+    "activo": "sí",
+    "destacado": "",
+    "stock": "sí",
+    "ficha": "Uso: látex, esmaltes y barnices; Medidas: consultar"
+  },
+  {
+    "categoria": "Accesorios",
+    "sku": "ACC-CIN",
+    "nombre": "Cinta de enmascarar",
+    "marca": "",
+    "precio": "",
+    "descripcion": "Cinta de papel para proteger marcos, zócalos y vidrios al pintar. Producto de ejemplo.",
+    "imagenes": [
+      "assets/productos/acc-cin.svg"
+    ],
+    "activo": "sí",
+    "destacado": "",
+    "stock": "sí",
+    "ficha": "Uso: enmascarado; Medidas: consultar"
+  }
+]

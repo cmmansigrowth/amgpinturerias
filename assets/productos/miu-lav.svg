@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f4f8"/><stop offset="1" stop-color="#e9e5ef"/></linearGradient>
+<linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="#cfd3da"/><stop offset=".45" stop-color="#f7f8fa"/><stop offset="1" stop-color="#b9bec7"/></linearGradient></defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<g transform="translate(0,0)">
+<ellipse cx="300" cy="500" rx="170" ry="22" fill="#000" opacity=".12"/>
+<path d="M140 150h320v330c0 18-72 30-160 30s-160-12-160-30z" fill="url(#m)"/>
+<ellipse cx="300" cy="150" rx="160" ry="30" fill="#e3e6eb" stroke="#aeb4be" stroke-width="4"/>
+<ellipse cx="300" cy="150" rx="132" ry="22" fill="#cfd3da"/>
+<path d="M150 145c0-90 300-90 300 0" fill="none" stroke="#8a919c" stroke-width="7"/>
+<path d="M140 215h320v215H140z" fill="#7b4fc0"/>
+<path d="M140 215h320v38H140z" fill="#111"/>
+<text x="300" y="242" font-family="Arial Black,Arial,sans-serif" font-size="24" font-weight="900" fill="#fff" text-anchor="middle" letter-spacing="3">MIURA</text>
+<text x="300" y="320" font-family="Arial Black,Arial,sans-serif" font-size="40" font-weight="900" fill="#fff" text-anchor="middle">LAVABLE</text>
+<text x="300" y="365" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#fff" opacity=".9" text-anchor="middle" letter-spacing="2">INTERIOR</text>
+<path d="M140 400h320v30H140z" fill="#000" opacity=".18"/>
+<g transform="translate(176,404)"><rect width="22" height="22" fill="#e6007e"/><rect x="26" width="22" height="22" fill="#ffd200"/><rect x="52" width="22" height="22" fill="#00a0e3"/></g>
+</g></svg>
