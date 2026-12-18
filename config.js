@@ -9,11 +9,11 @@ window.CATALOGO_CONFIG = {
   //   "demo"        → usa data/productos.json (productos de ejemplo)
   //   "apps_script" → usa la URL de la Web App de Apps Script (recomendado)
   //   "csv"         → usa la planilla publicada como CSV
-  DATA_SOURCE: "demo",
+  DATA_SOURCE: "apps_script",
 
   // URL de la Web App de Apps Script (termina en /exec). Se usa para leer
   // productos (si DATA_SOURCE = "apps_script") y SIEMPRE para enviar consultas.
-  APPS_SCRIPT_URL: "",
+  APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbytbKgkgWI0u5NEmqRxxgNdP14Z8Tke7G0GrAgWmuoKQuxFZe8FV434s1OqIiVPs86u/exec",
 
   // Solo si DATA_SOURCE = "csv". Lee la PRIMERA hoja de la planilla.
   SHEET_CSV_URL: "",
