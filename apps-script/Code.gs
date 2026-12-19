@@ -81,12 +81,51 @@ function onOpen() {
     .addItem("Actualizar sitio ahora (limpiar caché)", "limpiarCache")
     .addItem("Hacer públicas las imágenes de Drive", "hacerPublicasLasImagenes")
     .addItem("Revisar productos con errores", "revisarProductos")
+    .addSeparator()
+    .addItem("Conectar con Growth Polaris", "conectarGrowthPolaris")
     .addToUi();
 }
 
 function limpiarCache() {
   CacheService.getScriptCache().remove("productos");
   SpreadsheetApp.getActive().toast("Listo. El sitio va a mostrar los cambios en la próxima carga.", "Catálogo");
+}
+
+/* ======================= GROWTH POLARIS ======================= */
+
+/** Clave secreta para que el panel lea la planilla sin hacerla pública. Se crea la primera vez. */
+function clavePanel_() {
+  const props = PropertiesService.getScriptProperties();
+  let k = props.getProperty("PANEL_CLAVE");
+  if (!k) {
+    k = Utilities.getUuid().replace(/-/g, "");
+    props.setProperty("PANEL_CLAVE", k);
+  }
+  return k;
+}
+
+/** GET ?accion=panel&clave=… → todas las hojas como valores (solo lectura). */
+function panelPolaris_(clave) {
+  const k = prop_("PANEL_CLAVE");
+  if (!k || String(clave || "") !== k) return json_({ ok: false, error: "clave" });
+  const hojas = SpreadsheetApp.getActive().getSheets().map(function (h) {
+    return { nombre: h.getName(), valores: h.getDataRange().getDisplayValues() };
+  });
+  return json_({ ok: true, hojas: hojas });
+}
+
+/** Menú: muestra la URL del script y la clave para pegar en Growth Polaris. */
+function conectarGrowthPolaris() {
+  const clave = clavePanel_();
+  const url = ScriptApp.getService().getUrl() || "(primero implementá la aplicación web)";
+  const html = HtmlService.createHtmlOutput(
+    '<div style="font-family:Arial,sans-serif;font-size:13px;line-height:1.5">' +
+    '<p>En Growth Polaris, en Configuración, pegá estos dos datos:</p>' +
+    '<p><b>URL del script</b><br><input style="width:100%" readonly value="' + url + '" onclick="this.select()"></p>' +
+    '<p><b>Clave</b><br><input style="width:100%" readonly value="' + clave + '" onclick="this.select()"></p>' +
+    '<p style="color:#666">La planilla puede quedar en Restringido. No compartas la clave.</p></div>'
+  ).setWidth(460).setHeight(260);
+  SpreadsheetApp.getUi().showModalDialog(html, "Conectar con Growth Polaris");
 }
 
 /* ======================= INSTALACIÓN ======================= */
@@ -427,6 +466,7 @@ function doGet(e) {
   if (accion === "feed") {
     return ContentService.createTextOutput(feedMeta_()).setMimeType(ContentService.MimeType.CSV);
   }
+  if (accion === "panel") return panelPolaris_(e.parameter.clave);
   return json_({ ok: true, actualizado: new Date().toISOString(), productos: productos_() });
 }
 
